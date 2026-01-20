@@ -1,0 +1,93 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        padding: 0;
+        margin: 0;
+        background: #333;
+      }
+
+      .scoreboard {
+        display: flex;
+        align-items: center;
+        width: 500px;
+        height: 50px;
+        margin: auto;
+        font-family: monospace;
+        font-size: 36px;
+        font-weight: bold;
+        color: white;
+      }
+
+      #score1 {
+        flex: 1;
+        text-align: right;
+      }
+
+      #score2 {
+        flex: 1;
+        text-align: left;
+      }
+
+      .game {
+        position: relative;
+        overflow: hidden;
+        width: 500px;
+        height: 400px;
+        margin: auto;
+        background: black;
+        border: 1px solid white;
+      }
+
+      .center {
+        position: absolute;
+        left: 50%;
+        top: 0;
+        height: 100%;
+        border-left: 1px dashed white;
+      }
+
+      .paddle {
+        position: absolute;
+        width: 20px;
+        height: 100px;
+        margin-top: -50px;
+        top: 0;
+        background: white;
+      }
+
+      #paddle1 {
+        left: 0;
+      }
+
+      #paddle2 {
+        right: 0;
+      }
+
+      #ball {
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        margin-left: -10px;
+        margin-top: -10px;
+        border-radius: 50%;
+        background: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="scoreboard">
+      <div id="score1">0</div>
+      :
+      <div id="score2">0</div>
+    </div>
+    <div class="game">
+      <div class="paddle" id="paddle1"></div>
+      <div class="paddle" id="paddle2"></div>
+      <div class="center"></div>
+      <div id="ball"></div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>

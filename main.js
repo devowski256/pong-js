@@ -57,9 +57,9 @@ function loop() {
     ball.direction.y = -1;
   }
 
-  if (ball.x <= 30 && Math.abs(ball.y - player1.y) <= 60) {
+  if (ball.x <= 20 && Math.abs(ball.y - player1.y) <= 60) {
     ball.direction.x = 1;
-  } else if (ball.x >= WIDTH - 30 && Math.abs(ball.y - player2.y) <= 60) {
+  } else if (ball.x >= WIDTH - 20 && Math.abs(ball.y - player2.y) <= 60) {
     ball.direction.x = -1;
   } else if (ball.x < 10) {
     handleWin(2);
